@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: clever-brattain-0ca9f913ad-srv
+spec:
+  selector:
+    app: clever-brattain-0ca9f913ad
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
